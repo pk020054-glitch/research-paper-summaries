@@ -1,0 +1,167 @@
+\documentclass[12pt]{article}
+
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+
+\title{\textbf{Predictive Maintenance using Digital Twins \\ \vspace{0.3cm} \large PhD-Level Summary (Easy Language)}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\onehalfspacing
+
+\section{Introduction}
+
+Predictive Maintenance (PdM) is a modern approach that uses data and models to predict machine failures before they occur. Digital Twins are virtual copies of physical machines that continuously receive real-time data and simulate system behavior.
+
+This paper studies how Digital Twins can be used to improve predictive maintenance systems. A major motivation is the lack of real failure data, as machines are often repaired before failure occurs. Digital Twins can generate synthetic data and simulate failures, making prediction more effective.
+
+\section{Concept of Digital Twin}
+
+A Digital Twin consists of four main components:
+
+\begin{itemize}
+    \item Physical system (real machine)
+    \item Digital model (virtual representation)
+    \item Data communication (sensors and networks)
+    \item Data analytics (machine learning or simulation)
+\end{itemize}
+
+The Digital Twin continuously updates using real-time data and can simulate future behavior and predict failures.
+
+\section{Role in Predictive Maintenance}
+
+Traditional predictive maintenance suffers from a lack of failure data. Digital Twins address this issue by:
+
+\begin{itemize}
+    \item Generating synthetic data
+    \item Simulating degradation and failure scenarios
+    \item Supporting decision-making through virtual experiments
+\end{itemize}
+
+This improves the accuracy and reliability of predictive maintenance models.
+
+\section{Research Methodology}
+
+The paper follows a Systematic Literature Review (SLR) approach. A large number of studies were collected and filtered to identify relevant work.
+
+\begin{itemize}
+    \item Initial studies: 831
+    \item Final selected studies: 42
+\end{itemize}
+
+The selected studies were analyzed based on objectives, applications, methods, and challenges.
+
+\section{Objectives of Digital Twin-Based Predictive Maintenance}
+
+The main objectives identified in the literature are:
+
+\begin{itemize}
+    \item Estimation of Remaining Useful Life (RUL)
+    \item Fault detection and diagnosis
+    \item Continuous monitoring of machine health
+    \item Development of predictive maintenance frameworks
+\end{itemize}
+
+Prediction tasks are generally divided into classification (fault detection) and regression (RUL prediction).
+
+\section{Application Domains}
+
+Digital Twin-based predictive maintenance is applied in several domains:
+
+\begin{itemize}
+    \item Manufacturing (CNC machines, industrial robots)
+    \item Energy systems (wind turbines, power grids)
+    \item Aerospace (aircraft engines)
+    \item Oil, marine, and transportation systems
+\end{itemize}
+
+Most studies focus on components such as bearings and gearboxes due to their high failure rates.
+
+\section{Modeling Approaches}
+
+Three main types of models are used:
+
+\subsection{Physics-Based Models}
+These models use physical laws and engineering principles. They are accurate but complex.
+
+\subsection{Data-Driven Models}
+These models use machine learning and historical data. They are flexible but require large datasets.
+
+\subsection{Hybrid Models}
+These combine physics-based and data-driven approaches. They provide better performance and are considered the most promising direction.
+
+\section{Machine Learning and Deep Learning Methods}
+
+Various AI techniques are used in Digital Twin-based predictive maintenance:
+
+\subsection{Machine Learning}
+\begin{itemize}
+    \item Support Vector Machines (SVM)
+    \item Decision Trees
+    \item Random Forest
+    \item Clustering methods
+\end{itemize}
+
+\subsection{Deep Learning}
+\begin{itemize}
+    \item Convolutional Neural Networks (CNN)
+    \item Long Short-Term Memory (LSTM)
+    \item Autoencoders
+    \item Generative Adversarial Networks (GAN)
+\end{itemize}
+
+These methods are used for feature extraction, anomaly detection, and RUL prediction.
+
+\section{System Architecture}
+
+Digital Twin systems can operate at different levels:
+
+\begin{itemize}
+    \item Component level (e.g., bearing)
+    \item System level (e.g., engine)
+    \item System-of-systems level (e.g., factory)
+\end{itemize}
+
+The architecture also includes sensors, communication systems, and data processing modules.
+
+\section{Challenges}
+
+Several challenges are identified in implementing Digital Twin-based predictive maintenance:
+
+\begin{itemize}
+    \item Lack of high-quality failure data
+    \item High computational cost of simulations
+    \item Complexity of modeling real systems
+    \item Difficulty in integrating physical and digital systems
+    \item Uncertainty in prediction accuracy
+\end{itemize}
+
+\section{Future Research Directions}
+
+Future work should focus on:
+
+\begin{itemize}
+    \item Development of hybrid models combining physics and AI
+    \item Improved data generation using Digital Twins
+    \item Real-time predictive maintenance systems
+    \item Scalable and efficient system architectures
+    \item Integration with IoT, cloud computing, and AI technologies
+\end{itemize}
+
+\section{Conclusion}
+
+Digital Twins provide a powerful approach to enhance predictive maintenance by enabling simulation, data generation, and real-time monitoring. However, challenges such as computational complexity and system integration need to be addressed.
+
+\bigskip
+
+\textit{Digital Twins improve predictive maintenance by creating virtual models of machines that can simulate behavior and predict failures.}
+
+\end{document}
+\cite{level1_P2.tex}

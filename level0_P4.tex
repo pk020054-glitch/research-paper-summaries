@@ -1,0 +1,164 @@
+\documentclass[12pt]{article}
+
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+
+\title{\textbf{Time-Based and Condition-Based Maintenance \\ \vspace{0.3cm} \large PhD-Level Summary (Easy Language)}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\onehalfspacing
+
+\section{Introduction}
+
+Maintenance is very important in industry because it affects cost, safety, and productivity. There are two main traditional approaches:
+
+\begin{itemize}
+    \item Corrective Maintenance (repair after failure)
+    \item Preventive Maintenance (repair before failure)
+\end{itemize}
+
+Corrective maintenance leads to high cost and downtime, so preventive maintenance is preferred. Two important types of preventive maintenance are Time-Based Maintenance (TBM) and Condition-Based Maintenance (CBM).
+
+\section{Time-Based Maintenance (TBM)}
+
+Time-Based Maintenance is a traditional method where maintenance is done at fixed time intervals.
+
+\subsection{Working Principle}
+
+\begin{itemize}
+    \item Collect failure time data
+    \item Analyse data using statistical models
+    \item Decide maintenance schedule
+\end{itemize}
+
+TBM assumes that machine failure depends on age, which follows the bathtub curve (early failure, normal operation, wear-out).
+
+\subsection{Advantages}
+
+\begin{itemize}
+    \item Simple and easy to implement
+    \item Well-established methods
+\end{itemize}
+
+\subsection{Limitations}
+
+\begin{itemize}
+    \item Assumes failures depend on age (not always true)
+    \item Requires large failure data
+    \item Fixed schedules may not suit all machines
+    \item Can lead to unnecessary maintenance or unexpected failure
+\end{itemize}
+
+\section{Condition-Based Maintenance (CBM)}
+
+Condition-Based Maintenance is a modern approach where maintenance decisions are based on the actual condition of the machine.
+
+\subsection{Working Principle}
+
+\begin{itemize}
+    \item Monitor machine condition using sensors
+    \item Analyse collected data
+    \item Perform maintenance only when needed
+\end{itemize}
+
+CBM is based on the idea that machines show warning signs before failure.
+
+\subsection{Condition Monitoring Techniques}
+
+\begin{itemize}
+    \item Vibration monitoring
+    \item Acoustic (sound) monitoring
+    \item Oil analysis
+    \item Temperature and electrical monitoring
+\end{itemize}
+
+\subsection{Decision Methods}
+
+\begin{itemize}
+    \item Current Condition Evaluation (CCEB)
+    \item Future Condition Prediction (FCPB)
+\end{itemize}
+
+\subsection{Advantages}
+
+\begin{itemize}
+    \item Reduces unnecessary maintenance
+    \item Avoids sudden failures
+    \item Improves safety and reliability
+    \item More realistic for industrial applications
+\end{itemize}
+
+\subsection{Limitations}
+
+\begin{itemize}
+    \item High cost of sensors and monitoring systems
+    \item Complex data analysis
+    \item Prediction uncertainty
+    \item Requires skilled personnel
+\end{itemize}
+
+\section{Comparison of TBM and CBM}
+
+\subsection{Data}
+
+\begin{itemize}
+    \item TBM uses failure time data
+    \item CBM uses condition monitoring data
+\end{itemize}
+
+\subsection{Approach}
+
+\begin{itemize}
+    \item TBM follows fixed schedules
+    \item CBM follows real-time condition
+\end{itemize}
+
+\subsection{Decision Making}
+
+\begin{itemize}
+    \item TBM uses optimisation models
+    \item CBM uses prediction and threshold-based decisions
+\end{itemize}
+
+\subsection{Practical Use}
+
+\begin{itemize}
+    \item TBM is less flexible
+    \item CBM is more practical and efficient
+\end{itemize}
+
+\section{Challenges}
+
+\begin{itemize}
+    \item Data collection is difficult (TBM needs failure data, CBM needs sensors)
+    \item Data analysis is complex
+    \item Decision making involves uncertainty
+\end{itemize}
+
+\section{Future Directions}
+
+\begin{itemize}
+    \item Development of advanced sensors
+    \item Use of Prognostics and Health Management (PHM)
+    \item Improved software systems for maintenance
+    \item Hybrid models combining TBM and CBM
+\end{itemize}
+
+\section{Conclusion}
+
+Time-Based Maintenance is simple but less practical in real-world applications. Condition-Based Maintenance is more advanced and efficient because it uses real-time data to make decisions.
+
+\bigskip
+
+\textit     {     Condition-Based Maintenance is a smarter approach that uses machine data to decide the right time for maintenance.}
+
+\end{document}
+\cite{level0_P4.tex}

@@ -1,0 +1,142 @@
+\documentclass[12pt]{article}
+
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+
+\title{\textbf{SCANIA Component X Dataset for Predictive Maintenance \\ \vspace{0.3cm} \large PhD-Level Summary (Easy Language)}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\onehalfspacing
+
+\section{Introduction}
+
+Predictive Maintenance (PdM) aims to predict machine failures before they occur using data and machine learning. However, one major challenge in this field is the lack of publicly available real-world datasets, as companies often keep their data private.
+
+This paper introduces a real-world dataset collected from SCANIA trucks, focusing on an anonymized engine component called Component X. The dataset is designed to support research in predictive maintenance using realistic industrial data.
+
+\section{Motivation}
+
+Most existing research in predictive maintenance relies on simulated datasets, which do not fully capture real-world complexity. Real-world data includes noise, missing values, and complex relationships between variables.
+
+The dataset proposed in this paper addresses this gap by providing a large-scale, real-world multivariate time series dataset that can be used as a benchmark for research and model comparison.
+
+\section{Dataset Composition}
+
+The dataset consists of three main types of data:
+
+\subsection{Operational Data}
+
+Operational data is collected from onboard sensors in trucks and includes information about machine condition and performance over time. This data is structured as multivariate time series and includes numerical features and histogram-based features.
+
+\subsection{Repair Data}
+
+Repair data contains information about maintenance events and failures. It includes time-to-event information, which indicates when a component was repaired or replaced.
+
+\subsection{Specification Data}
+
+Specification data includes information about truck configurations such as engine type and technical specifications. These features help explain variations in machine behavior.
+
+\section{Dataset Structure}
+
+The dataset is divided into three parts:
+
+\begin{itemize}
+    \item Training set (70\%)
+    \item Validation set (15\%)
+    \item Test set (15\%)
+\end{itemize}
+
+The training set contains complete time series data, while the validation and test sets contain partial data to simulate real-world prediction scenarios.
+
+\section{Key Characteristics}
+
+\subsection{Multivariate Time Series}
+
+The dataset contains multiple variables that evolve over time, capturing the degradation behavior of machine components.
+
+\subsection{Large Scale}
+
+The dataset includes data from more than 33,000 trucks and over one million observations, making it suitable for large-scale machine learning applications.
+
+\subsection{Low Missing Data}
+
+The dataset has less than 1\% missing values per feature, ensuring good data quality.
+
+\subsection{Imbalanced Data}
+
+The dataset is highly imbalanced, with most components being healthy and only a small percentage representing failures.
+
+\section{Machine Learning Applications}
+
+The dataset can be used for various predictive maintenance tasks:
+
+\begin{itemize}
+    \item Classification (failure prediction)
+    \item Regression (Remaining Useful Life estimation)
+    \item Survival analysis (failure probability over time)
+    \item Anomaly detection (detect abnormal behavior)
+\end{itemize}
+
+\section{Data Collection Challenges}
+
+Several challenges arise during data collection:
+
+\begin{itemize}
+    \item Sensor disconnections and communication errors
+    \item Software updates causing data resets
+    \item Limited access to repair records from external workshops
+\end{itemize}
+
+These challenges reflect real-world conditions and increase the dataset’s realism.
+
+\section{Data Privacy and Anonymization}
+
+To protect confidentiality, the dataset is anonymized:
+
+\begin{itemize}
+    \item No real timestamps are provided
+    \item Variable names are anonymized
+    \item Vehicle identities are replaced with IDs
+    \item Data values are slightly modified while preserving patterns
+\end{itemize}
+
+Despite anonymization, the dataset remains useful for predictive modeling.
+
+\section{Evaluation Metric}
+
+The performance of predictive models is evaluated using a cost-based function. Different types of prediction errors have different costs:
+
+\begin{itemize}
+    \item False negative (missing a failure) has very high cost
+    \item False positive (unnecessary maintenance) has lower cost
+\end{itemize}
+
+This reflects real-world industrial priorities.
+
+\section{Key Contributions}
+
+\begin{itemize}
+    \item Provides a real-world dataset for predictive maintenance
+    \item Includes multivariate time series data
+    \item Supports multiple machine learning tasks
+    \item Introduces a benchmark for reproducible research
+\end{itemize}
+
+\section{Conclusion}
+
+The SCANIA Component X dataset is a valuable contribution to predictive maintenance research. It provides realistic industrial data that enables the development and evaluation of advanced machine learning models.
+
+\bigskip
+
+\centerline{\textit{Real-world datasets like SCANIA Component X are essential for building accurate and practical predictive maintenance models.}}
+
+\end{document}
+\cite{level1_P4.tex}

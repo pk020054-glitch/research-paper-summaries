@@ -1,0 +1,155 @@
+\documentclass[12pt]{article}
+
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+
+\title{\textbf{Time Series Prediction Algorithm for Intelligent Predictive Maintenance \\ \vspace{0.3cm} \large PhD-Level Summary (Easy Language)}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\onehalfspacing
+
+\section{Introduction}
+
+Predictive Maintenance (PdM) aims to predict when a machine will fail so that maintenance can be performed at the right time. A key task in PdM is estimating the Remaining Useful Life (RUL) of a machine.
+
+Traditional methods such as the exponential model are widely used for RUL prediction. However, these methods often fail to provide accurate predictions when machine behavior changes suddenly or remains too smooth. This paper proposes a Time Series Prediction (TSP) algorithm to overcome these limitations.
+
+\section{Problem with Existing Methods}
+
+The exponential model has two major limitations:
+
+\begin{itemize}
+    \item When machine degradation is smooth, it overestimates RUL and predicts longer life than actual.
+    \item When degradation changes suddenly, it fails to capture rapid changes and gives delayed predictions.
+\end{itemize}
+
+These issues lead to inaccurate maintenance decisions and potential system failures.
+
+\section{Proposed Time Series Prediction (TSP) Algorithm}
+
+The TSP algorithm uses time series analysis to predict future machine behavior based on historical data.
+
+\subsection{Key Idea}
+
+The current state of a machine depends on its past values. This relationship is captured using time series models.
+
+\subsection{Time Series Models Used}
+
+\begin{itemize}
+    \item Autoregressive (AR) model
+    \item Moving Average (MA) model
+    \item Autoregressive Moving Average (ARMA) model
+    \item Autoregressive Integrated Moving Average (ARIMA) model
+\end{itemize}
+
+These models capture trends, noise, and temporal dependencies in the data.
+
+\section{Working Procedure of TSP}
+
+The TSP algorithm follows these steps:
+
+\begin{itemize}
+    \item Collect machine condition data
+    \item Detect when the machine enters a degraded (sick) state
+    \item Select historical data for model building
+    \item Transform data to make it stationary
+    \item Build multiple ARIMA models
+    \item Select the best model using Bayesian Information Criterion (BIC)
+    \item Remove insignificant predictors
+    \item Finalize the model
+    \item Predict future values and estimate RUL
+\end{itemize}
+
+This process ensures that the model adapts to the actual behavior of the machine.
+
+\section{Pre-Alarm Module (PreAM)}
+
+To improve maintenance decisions, the paper introduces a Pre-Alarm Module.
+
+\subsection{Function}
+
+It provides early warnings based on changes in RUL.
+
+\subsection{Types of Alerts}
+
+\begin{itemize}
+    \item Green: Safe condition
+    \item Blue: Warning (RUL is low)
+    \item Brown: Unstable condition (rapid deterioration)
+    \item Red: Critical condition (immediate maintenance required)
+\end{itemize}
+
+This module helps in timely maintenance actions.
+
+\section{Death Correlation Index (DCI)}
+
+The Death Correlation Index measures how close a machine is to failure.
+
+\begin{itemize}
+    \item Value ranges from 0 to 1
+    \item Higher value indicates higher probability of failure
+\end{itemize}
+
+DCI helps in identifying whether a machine is near the failure state.
+
+\section{System Architecture}
+
+The proposed system operates at a factory-wide level and includes:
+
+\begin{itemize}
+    \item Sensors for data collection
+    \item Data processing modules
+    \item Predictive models (TSP)
+    \item Central database
+    \item User interface for monitoring
+\end{itemize}
+
+This architecture supports large-scale industrial applications.
+
+\section{Experimental Results}
+
+Two industrial examples are presented:
+
+\begin{itemize}
+    \item Throttle valve in solar-cell manufacturing
+    \item Oilless bushing in a molding machine
+\end{itemize}
+
+In both cases, the TSP algorithm provides more accurate RUL predictions compared to the exponential model. The exponential model shows large prediction errors, especially under smooth or rapidly changing conditions.
+
+\section{Advantages of TSP}
+
+\begin{itemize}
+    \item Higher prediction accuracy
+    \item Ability to handle both smooth and sudden changes
+    \item Adaptive to different machine behaviors
+    \item Reduced noise impact
+    \item Suitable for real industrial applications
+\end{itemize}
+
+\section{Limitations}
+
+\begin{itemize}
+    \item Focuses mainly on short-term prediction
+    \item Requires proper data preprocessing
+    \item More complex than simple models
+\end{itemize}
+
+\section{Conclusion}
+
+The Time Series Prediction (TSP) algorithm provides a more accurate and reliable approach for predicting machine failures compared to traditional exponential models. By using historical data patterns and statistical model selection, it improves RUL estimation and supports better maintenance decision-making.
+
+\bigskip
+
+\textit{Time series models improve predictive maintenance by using past data patterns to accurately estimate machine failure time.}
+
+\end{document}
+\cite{level1_P3.tex}

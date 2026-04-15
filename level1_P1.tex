@@ -1,0 +1,139 @@
+\documentclass[12pt]{article}
+
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+
+\title{\textbf{Challenges in Predictive Maintenance \\ \vspace{0.3cm} \large PhD-Level Summary (Easy Language)}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\onehalfspacing
+
+\section{Introduction}
+
+Predictive Maintenance (PdM) is a modern maintenance strategy that uses sensor data and analytical models to predict machine failures before they occur. It helps reduce costs, improve safety, and increase productivity. However, implementing PdM in real industrial environments is challenging due to data, computational, and system-level issues.
+
+\section{Evolution of Maintenance Strategies}
+
+Maintenance strategies have evolved over time:
+
+\begin{itemize}
+    \item \textbf{Corrective Maintenance:} Repair after failure (high cost and downtime)
+    \item \textbf{Preventive Maintenance:} Repair at fixed intervals (may be early or late)
+    \item \textbf{Condition-Based Maintenance (CBM):} Monitor machine condition using sensors
+    \item \textbf{Predictive Maintenance (PdM):} Use data and models to predict failure and RUL
+    \item \textbf{Prescriptive Maintenance:} Suggest actions to avoid failure
+\end{itemize}
+
+PdM depends on CBM, and prescriptive maintenance depends on PdM.
+
+\section{Main Components of Predictive Maintenance}
+
+\subsection{Anomaly Detection}
+
+Anomaly detection identifies unusual patterns in sensor data.
+
+\textbf{Types of anomalies:}
+\begin{itemize}
+    \item Point anomalies (single abnormal value)
+    \item Pattern anomalies (abnormal behavior)
+    \item Contextual anomalies (abnormal in specific conditions)
+\end{itemize}
+
+\textbf{Methods:}
+\begin{itemize}
+    \item Statistical techniques
+    \item Machine learning (clustering, neural networks)
+\end{itemize}
+
+Anomaly detection helps remove noise and detect important events.
+
+\subsection{Prognostics}
+
+Prognostics focuses on predicting future machine condition and Remaining Useful Life (RUL).
+
+\textbf{Types of models:}
+\begin{itemize}
+    \item Knowledge-based (expert rules)
+    \item Physics-based (mathematical models)
+    \item Data-driven (machine learning and statistical models)
+\end{itemize}
+
+Combining different approaches usually gives better results.
+
+\subsection{Architectural Perspective}
+
+The system architecture defines how data is collected, processed, and analyzed.
+
+\textbf{Types of architectures:}
+\begin{itemize}
+    \item Cloud-based (centralized processing)
+    \item Edge computing (processing near machines)
+    \item Fog computing (intermediate layer)
+\end{itemize}
+
+Modern systems combine edge and cloud to improve performance.
+
+\section{Big Data Characteristics in PdM}
+
+Predictive maintenance systems follow the 5 V’s of Big Data:
+
+\begin{itemize}
+    \item Volume: Large amount of data
+    \item Velocity: Real-time data processing
+    \item Variety: Different types of data
+    \item Veracity: Data quality and accuracy
+    \item Value: Useful insights from data
+\end{itemize}
+
+Handling these characteristics is a major challenge.
+
+\section{Main Challenges in Predictive Maintenance}
+
+\begin{itemize}
+    \item \textbf{Data Quality:} Noisy, missing, or incorrect sensor data
+    \item \textbf{Big Data Handling:} Large data volume and real-time processing
+    \item \textbf{Model Generalization:} Models are specific to certain machines
+    \item \textbf{Lack of Real Data:} Limited labeled industrial datasets
+    \item \textbf{Anomaly Detection Issues:} Difficult to distinguish noise from real faults
+    \item \textbf{Prediction Accuracy:} Models are less accurate in early stages
+    \item \textbf{Computational Complexity:} High computational requirements
+    \item \textbf{Integration:} Difficult to combine data, models, and system architecture
+\end{itemize}
+
+\section{Important Insights}
+
+\begin{itemize}
+    \item Combining anomaly detection with prognostics improves prediction accuracy
+    \item Hybrid models (data-driven + physics + expert knowledge) are more effective
+    \item Distributed systems (edge + cloud) are required for real-time applications
+    \item Real industrial data is necessary for reliable model validation
+\end{itemize}
+
+\section{Future Directions}
+
+\begin{itemize}
+    \item Improve data cleaning and preprocessing
+    \item Develop real-time prediction systems
+    \item Create general models applicable to multiple machines
+    \item Improve integration of system components
+    \item Use anomaly detection results as features for prediction models
+\end{itemize}
+
+\section{Conclusion}
+
+Predictive maintenance is a powerful approach for modern industries, but several challenges remain. A successful PdM system requires effective data processing, accurate predictive models, and efficient system architecture.
+
+\bigskip
+
+\textit{Predictive maintenance uses data and analytics to predict failures, but real-world challenges make its implementation complex.}
+
+\end{document}
+\cite{level1_P1.tex}

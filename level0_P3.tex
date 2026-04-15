@@ -1,0 +1,207 @@
+\documentclass[12pt]{article}
+
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+
+\title{\textbf{Remaining Useful Life Estimation: \\ A Review of Statistical Data-Driven Approaches \\ \vspace{0.3cm} \large Structured Summary}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\onehalfspacing
+
+\section{Introduction}
+
+Remaining Useful Life (RUL) refers to the amount of time left before a machine or system fails. It is an important concept in condition-based maintenance and prognostics. Accurate estimation of RUL helps in planning maintenance, reducing costs, avoiding unexpected failures, and improving system safety.
+
+RUL is not a fixed value; it is a random variable because it depends on several uncertain factors such as operating conditions, environment, and system health. Therefore, RUL must be estimated using available data rather than being directly observed.
+
+\section{Types of Data Used}
+
+Statistical data-driven approaches rely on two main types of data:
+
+\subsection{Event Data}
+This includes failure times, repair history, and maintenance records.
+
+\subsection{Condition Monitoring Data}
+This includes sensor measurements such as vibration, temperature, pressure, and oil analysis data.
+
+\subsection{Direct and Indirect Data}
+
+Condition monitoring data can be classified into:
+\begin{itemize}
+    \item \textbf{Direct data:} Directly reflects system degradation (e.g., crack size, wear level).
+    \item \textbf{Indirect data:} Provides indirect information about system health (e.g., vibration, noise).
+\end{itemize}
+
+\section{Classification of RUL Models}
+
+RUL estimation models are divided into two main categories based on the type of observed data.
+
+\section{Models Based on Direct Data}
+
+\subsection{Regression Models}
+
+These models track degradation trends and predict when a predefined threshold will be reached.
+
+\textbf{Advantages:}
+\begin{itemize}
+    \item Simple and easy to implement
+\end{itemize}
+
+\textbf{Limitations:}
+\begin{itemize}
+    \item Limited ability to capture randomness
+    \item Often provide approximate results
+\end{itemize}
+
+\subsection{Wiener Process Models}
+
+These models represent degradation as a stochastic process consisting of a deterministic trend and random noise.
+
+\textbf{Advantages:}
+\begin{itemize}
+    \item Strong mathematical foundation
+    \item Analytical solutions available
+\end{itemize}
+
+\textbf{Limitations:}
+\begin{itemize}
+    \item Assumes linear behavior
+    \item Allows non-monotonic degradation, which may not always be realistic
+\end{itemize}
+
+\subsection{Gamma Process Models}
+
+These models are used when degradation is monotonic (only increasing).
+
+\textbf{Advantages:}
+\begin{itemize}
+    \item Suitable for wear and fatigue processes
+    \item Relatively simple computation
+\end{itemize}
+
+\textbf{Limitations:}
+\begin{itemize}
+    \item Cannot model non-monotonic behavior
+\end{itemize}
+
+\subsection{Markov Models}
+
+These models represent system health as discrete states such as healthy, degraded, and failed.
+
+\textbf{Advantages:}
+\begin{itemize}
+    \item Easy interpretation
+    \item Suitable for practical systems
+\end{itemize}
+
+\textbf{Limitations:}
+\begin{itemize}
+    \item Assumes memoryless property
+    \item Requires large datasets
+\end{itemize}
+
+\section{Models Based on Indirect Data}
+
+\subsection{Stochastic Filtering Models}
+
+Examples include Kalman filters and particle filters. These models estimate hidden system states using observed data.
+
+\textbf{Advantages:}
+\begin{itemize}
+    \item Suitable for real-time prediction
+    \item Uses historical data effectively
+\end{itemize}
+
+\textbf{Limitations:}
+\begin{itemize}
+    \item Requires threshold selection
+    \item Computationally complex
+\end{itemize}
+
+\subsection{Covariate-Based Hazard Models}
+
+The proportional hazards model (PHM) relates system failure to influencing variables such as temperature and load.
+
+\textbf{Advantages:}
+\begin{itemize}
+    \item Incorporates multiple influencing factors
+    \item Flexible modeling framework
+\end{itemize}
+
+\textbf{Limitations:}
+\begin{itemize}
+    \item Requires failure data
+    \item Assumes proportional relationship between variables and hazard
+\end{itemize}
+
+\subsection{Hidden Markov Models}
+
+These models assume that the true system state is hidden and must be inferred from observed data.
+
+\textbf{Advantages:}
+\begin{itemize}
+    \item Effective for indirect observations
+\end{itemize}
+
+\textbf{Limitations:}
+\begin{itemize}
+    \item Complex model structure
+    \item Requires large datasets
+\end{itemize}
+
+\section{Important Concepts}
+
+\subsection{RUL as a Probability}
+
+RUL is treated as a probabilistic quantity rather than a fixed value.
+
+\subsection{Threshold-Based Failure}
+
+Failure is defined as the point when degradation reaches a predefined threshold.
+
+\subsection{Feature Extraction}
+
+Raw sensor data is transformed into meaningful features using techniques such as Fourier and wavelet transforms.
+
+\section{Challenges}
+
+Several challenges exist in RUL estimation:
+
+\begin{itemize}
+    \item Lack of sufficient data
+    \item Noise and uncertainty in measurements
+    \item Difficulty in defining failure thresholds
+    \item Model assumptions not matching real-world systems
+    \item Complexity of nonlinear and stochastic behavior
+\end{itemize}
+
+\section{Future Research Directions}
+
+Future work should focus on:
+
+\begin{itemize}
+    \item Developing hybrid models
+    \item Handling nonlinear systems
+    \item Improving real-time prediction
+    \item Reducing unrealistic assumptions
+    \item Better utilization of indirect data
+\end{itemize}
+
+\section{Conclusion}
+
+RUL estimation is a critical component of modern maintenance strategies. While many statistical data-driven models exist, no single method is universally applicable. The choice of model depends on the type of data, system characteristics, and application requirements.
+
+\bigskip
+
+\centerline{\textit{RUL estimation aims to predict how long a system will operate before failure using available data under uncertainty.}}
+
+\end{document}
+\cite{level0_P3.tex}

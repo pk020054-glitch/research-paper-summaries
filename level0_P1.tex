@@ -1,0 +1,236 @@
+\documentclass[12pt]{article}
+
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+
+\title{\textbf{Condition-Based Maintenance (CBM) -- Easy Summary}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\onehalfspacing
+
+\section{1. What is the main idea of this paper?}
+
+Machines fail over time. We need a smart way to decide \textbf{when to repair them}.
+
+Old methods:
+\begin{itemize}
+    \item Fix after breakdown (too late)
+    \item Fix at fixed time (waste of money)
+\end{itemize}
+
+\textbf{New method: Condition-Based Maintenance (CBM)}
+
+\textbf{Idea:} Check machine condition continuously and repair only when needed.
+
+This paper explains:
+\begin{itemize}
+    \item Diagnostics (fault detection)
+    \item Prognostics (failure prediction)
+    \item Models and techniques used
+\end{itemize}
+
+\section{2. How does CBM work? (3 Steps)}
+
+\subsection{Step 1: Data Collection (Data Acquisition)}
+
+Two types of data:
+
+\textbf{(1) Condition Data}
+\begin{itemize}
+    \item Vibration
+    \item Temperature
+    \item Sound
+    \item Pressure
+\end{itemize}
+
+\textbf{(2) Event Data}
+\begin{itemize}
+    \item Failure history
+    \item Repairs
+    \item Maintenance logs
+\end{itemize}
+
+\textbf{Important:} Both types are equally important.
+
+\subsection{Step 2: Data Processing}
+
+Raw data is cleaned and analyzed.
+
+\subsubsection{(A) Signal Data (Vibration)}
+
+\textbf{1. Time Domain}
+\begin{itemize}
+    \item Mean, RMS, Peak
+\end{itemize}
+
+\textbf{2. Frequency Domain}
+\begin{itemize}
+    \item FFT (Fast Fourier Transform)
+\end{itemize}
+
+\textbf{3. Time-Frequency}
+\begin{itemize}
+    \item Wavelet Transform (very powerful)
+\end{itemize}
+
+\subsubsection{(B) Simple Data (Temperature, Pressure)}
+
+\begin{itemize}
+    \item PCA (dimension reduction)
+    \item Regression (trend)
+    \item Time series models
+\end{itemize}
+
+\subsubsection{(C) Combined Data Models}
+
+\begin{itemize}
+    \item PHM (Proportional Hazards Model)
+    \item HMM (Hidden Markov Model)
+\end{itemize}
+
+\subsection{Step 3: Decision Making}
+
+Decide whether to repair or not.
+
+\section{3. Diagnostics (What is wrong?)}
+
+Answers:
+\begin{itemize}
+    \item Is there a fault?
+    \item Where is it?
+    \item What type?
+\end{itemize}
+
+\subsection{Methods}
+
+\textbf{1. Statistical Methods}
+\begin{itemize}
+    \item Hypothesis testing
+    \item SPC
+    \item Clustering
+    \item SVM
+\end{itemize}
+
+\textbf{2. AI Methods}
+\begin{itemize}
+    \item Neural Networks
+    \item Expert Systems
+    \item Fuzzy Logic
+\end{itemize}
+
+\textbf{3. Model-Based}
+\begin{itemize}
+    \item Compare expected vs actual behavior
+\end{itemize}
+
+\section{4. Prognostics (Future prediction)}
+
+Predict failure before it happens.
+
+\subsection{RUL (Remaining Useful Life)}
+
+\textbf{Definition:} Time left before failure.
+
+Example: If machine fails in 10 days, RUL = 10 days.
+
+\subsection{Methods}
+
+\textbf{1. Statistical}
+\begin{itemize}
+    \item PHM
+    \item Regression
+\end{itemize}
+
+\textbf{2. AI}
+\begin{itemize}
+    \item Neural Networks
+    \item Neuro-fuzzy systems
+\end{itemize}
+
+\textbf{3. Physics Models}
+\begin{itemize}
+    \item Crack models
+    \item Fatigue models
+\end{itemize}
+
+\section{5. Sensor Fusion}
+
+Use multiple sensors:
+\begin{itemize}
+    \item Vibration + Temperature + Sound
+\end{itemize}
+
+Improves accuracy.
+
+\section{6. Maintenance Optimization}
+
+Goals:
+\begin{itemize}
+    \item Reduce cost
+    \item Increase reliability
+    \item Avoid failure
+\end{itemize}
+
+Techniques:
+\begin{itemize}
+    \item Markov models
+    \item Genetic algorithms
+\end{itemize}
+
+\section{7. Problems in Current Research}
+
+\begin{itemize}
+    \item No standard datasets
+    \item Hard to combine data
+    \item AI is not explainable
+    \item Real-time implementation is difficult
+\end{itemize}
+
+\section{8. Future Scope}
+
+\begin{itemize}
+    \item AI + Physics models
+    \item Deep learning
+    \item Real-time systems
+    \item Digital twin
+\end{itemize}
+
+\section{9. Conclusion}
+
+\textbf{Old method:} Fix after failure or fixed schedule
+
+\textbf{New method:} Use data to predict and repair at right time
+
+\bigskip
+
+\textbf{CBM Steps:}
+\begin{enumerate}
+    \item Collect data
+    \item Analyze data
+    \item Decide action
+\end{enumerate}
+
+\bigskip
+
+\textbf{Key Ideas:}
+\begin{itemize}
+    \item Diagnostics = What is wrong?
+    \item Prognostics = When will it fail?
+\end{itemize}
+
+\bigskip
+
+\textbf{One-line summary:}
+
+\centerline{\textit{Use machine data to predict failure and repair at the right time.}}
+
+\end{document}
+\cite{level0_P1}

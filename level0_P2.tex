@@ -1,0 +1,172 @@
+\documentclass[12pt]{article}
+
+\usepackage[a4paper, margin=1in]{geometry}
+\usepackage{setspace}
+\usepackage{titlesec}
+
+\titleformat{\section}{\large\bfseries}{\thesection}{1em}{}
+\titleformat{\subsection}{\normalsize\bfseries}{\thesubsection}{1em}{}
+
+\title{\textbf{Rotating Machinery Prognostics: State of the Art, Challenges and Opportunities \\ \vspace{0.3cm} \large Structured Summary}}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+\onehalfspacing
+
+\section{Introduction and Motivation}
+
+Maintenance of industrial machinery is a critical factor affecting cost, safety, and productivity. Traditional maintenance strategies such as breakdown maintenance and time-based preventive maintenance are inefficient, as they either lead to unexpected failures or unnecessary servicing costs.
+
+Condition-Based Maintenance (CBM) has emerged as a modern solution that relies on real-time monitoring of machine health. A key component of CBM is prognostics, which focuses on predicting the remaining useful life, future condition, and probability of failure of machinery. Prognostics has the potential to significantly reduce downtime, maintenance costs, and safety risks.
+
+However, despite advancements in condition monitoring technologies, prognostics remains a developing research field with several unresolved challenges.
+
+\section{Classification of Prognostics Methods}
+
+Failure prediction methods can be broadly classified into three categories.
+
+\subsection{Traditional Reliability Models}
+
+These models use historical event data such as time-to-failure records. Common approaches include Weibull, exponential, and Poisson models.
+
+\textbf{Advantages:}
+\begin{itemize}
+    \item Simple and well-established
+    \item Useful for population-level analysis
+\end{itemize}
+
+\textbf{Limitations:}
+\begin{itemize}
+    \item Cannot provide predictions for individual machines
+    \item Only give average estimates
+\end{itemize}
+
+\subsection{Condition-Based Prognostics Models}
+
+These models use condition monitoring data obtained from sensors.
+
+\subsubsection{Physics-Based Models}
+
+These models rely on physical laws and engineering principles such as crack growth models and fatigue analysis.
+
+\textbf{Advantages:}
+\begin{itemize}
+    \item High accuracy when system physics is well understood
+    \item Require less data compared to data-driven models
+\end{itemize}
+
+\textbf{Limitations:}
+\begin{itemize}
+    \item Complex and difficult to implement
+    \item Require estimation of many parameters
+\end{itemize}
+
+\subsubsection{Data-Driven Models}
+
+These models learn patterns directly from data.
+
+\textbf{Examples:}
+\begin{itemize}
+    \item Time series models
+    \item Artificial neural networks
+    \item Neuro-fuzzy systems
+    \item Particle filtering
+\end{itemize}
+
+\textbf{Advantages:}
+\begin{itemize}
+    \item Do not require physical knowledge
+    \item Can capture complex relationships
+\end{itemize}
+
+\textbf{Limitations:}
+\begin{itemize}
+    \item Require large datasets
+    \item May fail when system conditions change
+    \item Often lack interpretability
+\end{itemize}
+
+\subsection{Integrated Approaches}
+
+These models combine both reliability data and condition monitoring data.
+
+\textbf{Examples:}
+\begin{itemize}
+    \item Proportional Hazards Model (PHM)
+    \item Hybrid statistical models
+\end{itemize}
+
+\textbf{Advantages:}
+\begin{itemize}
+    \item Improved prediction accuracy
+    \item Ability to provide long-term forecasts
+\end{itemize}
+
+\textbf{Limitations:}
+\begin{itemize}
+    \item Require multiple types of data
+    \item Increased complexity
+\end{itemize}
+
+\section{Challenges in Prognostics}
+
+Despite progress, several challenges limit the practical implementation of prognostics systems.
+
+\subsection{Integration of Reliability and Condition Data}
+
+Reliability models provide population-level information, while condition monitoring data reflect the health of individual machines. Integrating these two sources of information remains a significant challenge.
+
+\subsection{Censored Data}
+
+In practice, machines are often repaired before failure occurs. As a result, true failure times are unknown, leading to censored data. This causes difficulties in accurate model training and prediction.
+
+\subsection{Effects of Maintenance Actions}
+
+Maintenance actions do not always restore machines to a ``like-new'' condition. The degradation process may change after repairs, which is often not considered in existing models.
+
+\subsection{Effects of Operating Conditions}
+
+Machines operate under varying conditions such as load, speed, and environment. These variations affect sensor measurements and may lead to incorrect interpretation of machine health.
+
+\subsection{Non-linear Relationship Between Data and Health}
+
+Measured condition indicators (e.g., vibration) do not always directly represent the actual health of the machine. Failure may occur before or after predefined thresholds, leading to uncertainty.
+
+\subsection{Failure Interactions}
+
+Machines consist of multiple interacting components. Failure in one component may influence others, but most models treat components independently.
+
+\subsection{Model Assumptions}
+
+Many models rely on simplifying assumptions such as linearity and fixed parameters. However, real systems are complex and stochastic, making these assumptions unrealistic.
+
+\subsection{Performance Evaluation}
+
+There is a lack of standardized metrics for evaluating prognostics performance, including prediction accuracy, confidence, and robustness.
+
+\section{Opportunities for Future Research}
+
+The paper identifies several important directions for future work:
+
+\begin{itemize}
+    \item Integration of reliability and condition monitoring data
+    \item Development of methods to handle incomplete (censored) data
+    \item Modelling the effects of maintenance actions
+    \item Accounting for variable operating conditions
+    \item Learning non-linear relationships between condition data and actual health
+    \item Modelling interactions between multiple components
+    \item Reducing unrealistic assumptions in models
+    \item Developing standardized performance evaluation frameworks
+\end{itemize}
+
+\section{Conclusion}
+
+Prognostics plays a vital role in modern maintenance systems by enabling early prediction of machine failures. While significant progress has been made, existing models are still limited in their ability to handle real-world complexities.
+
+Accurate failure prediction requires better integration of data sources, more realistic modelling approaches, and consideration of practical operating conditions. Continued research in these areas is essential to develop reliable and applicable prognostics systems for industrial use.
+
+\end{document}
+\cite{level0_P2.tex}
